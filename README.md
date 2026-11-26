@@ -61,17 +61,7 @@ My work includes **full-stack applications, machine learning, AI-powered systems
 - **President** — MET Club, TWU
 - **Team Member & Leadership Roles** — Home Depot Canada
 
----
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=itsgnex&show_icons=true&hide_border=true&theme=transparent)
-
-</div>
-
----
 
 <div align="center">
 
